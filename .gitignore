@@ -53,3 +53,12 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# macOS / IDE
+.DS_Store
+.idea/
+
+# Compiled binaries without an extension (macOS/Linux `cc file.c -o name`)
+UUP/**/Nedelja*/*
+!UUP/**/Nedelja*/*.c
+!UUP/**/Nedelja*/*.h
